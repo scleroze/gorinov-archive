@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gorinov.org/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,5 +34,17 @@
     <loc>https://gorinov.org/quotes.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://gorinov.org/publications/1986-solar-eclipse.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gorinov.org/pdf/gorinov_fomin_1986_solar_eclipse.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
